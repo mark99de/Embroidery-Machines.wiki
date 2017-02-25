@@ -34,6 +34,7 @@ Priced high for just a bagVerdict: Brother LB6800PRW and Brother SE400 are the s
 **Cons :** If you are looking for an embroidery only machine this will be a great choice for you. Some users have reported that it is as good as Brother PE770 which costs almost the double. PE500 has a smaller work area when compared to Brother PE770. 
 
 ### 3. Brother SE400 
+![](http://www.brotherse400.com/images/Review/Brother-SE400.jpg)
 
 **Pros**
 * Sewing and embroidery machine
