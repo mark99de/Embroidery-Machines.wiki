@@ -1,6 +1,6 @@
 Embroidery machines are very costly. In U.S an embroidery machine will cost around $700 on an average. Paying such huge sums for embroidery machines can be a huge financial blunder, especially if you don’t use all the features that come with those high end embroidery machines. 
 
-If you are looking for a budget embroidery machine with all essential features, all is not lost for you. This 3 sewing machine can be [best sewing machine for home](http://sewingmachinesview.com/).
+If you are looking for a budget embroidery machine with all essential features, all is not lost for you. This 3 sewing machine can be the [best sewing machine for home](http://sewingmachinesview.com/).
 
 There are still some good quality embroidery machines available in U.S for well under $400. They may not have all the high end features but they will get the job done. 
 
