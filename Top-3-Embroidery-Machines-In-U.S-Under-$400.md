@@ -23,6 +23,7 @@ Below is the list of Top 3 budget embroidery machines. The list is based on good
 Priced high for just a bagVerdict: Brother LB6800PRW and Brother SE400 are the same, except you get a bag along with LB6800PRW. Both have same features. I would recommend SE400 rather than LB6800PRW, if there is a toss up between the two.
 
 ### 2.  Brother PE500
+![](http://raechelmyers.com/wp-content/uploads/2012/05/IMG_7505.jpg)
 
 **Pros**
 * 4″ x 4″ inch embroidery area
