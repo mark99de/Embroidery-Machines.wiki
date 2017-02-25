@@ -7,6 +7,7 @@ There are still some good quality embroidery machines available in U.S for well 
 Below is the list of Top 3 budget embroidery machines. The list is based on good user reviews, performance and price. You may find cheaper machines than this but, I have given 50% weight-age for Quality & Performance, 25 % for customer reviews and 25% for price.
 
 ### 1. Brother LB6800PRW
+![](http://www.sewingessentialsonline.com/wp-content/uploads/2014/07/Brother-LB6800PRW-Project-Runway-1.jpg)
 
 **Pros**
 * Sewing and embroidery machine
