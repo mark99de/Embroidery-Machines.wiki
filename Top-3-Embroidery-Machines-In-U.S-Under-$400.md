@@ -7,14 +7,14 @@ Below is the list of Top 3 budget embroidery machines. The list is based on good
 3. Brother LB6800PRW
 
 Pros
-•	Sewing and embroidery machine
-•	4″ x 4″ inch embroidery design editing
-•	USB connectivity
-•	67 built-in sewing stitches and 70 built-in embroidery designs
-•	LCD touch screen
-•	Automatic needle threader
-•	Straight stitches
-•	Comes with a bag
+* Sewing and embroidery machine
+* 4″ x 4″ inch embroidery design editing
+* USB connectivity
+* 67 built-in sewing stitches and 70 built-in embroidery designs
+* LCD touch screen
+* Automatic needle threader
+* Straight stitches
+* Comes with a bag
 
 Cons
 Priced high for just a bagVerdict: Brother LB6800PRW and Brother SE400 are the same, except you get a bag along with LB6800PRW. Both have same features. I would recommend SE400 rather than LB6800PRW, if there is a toss up between the two.
